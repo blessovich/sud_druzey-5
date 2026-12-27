@@ -1,0 +1,716 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/characters/GooseJudge.gd" id="1_b02gf"]
+[ext_resource type="Texture2D" path="res://assets/goose/parts/shadow.svg" id="2_qk2xb"]
+[ext_resource type="Texture2D" path="res://assets/goose/parts/impact.svg" id="3_flatm"]
+[ext_resource type="Texture2D" path="res://assets/goose/parts/block.svg" id="4_yuavi"]
+[ext_resource type="Texture2D" path="res://assets/goose/parts/feet.svg" id="5_v1kh8"]
+[ext_resource type="Texture2D" path="res://assets/goose/parts/body.svg" id="6_og75j"]
+[ext_resource type="Texture2D" path="res://assets/goose/parts/wing_left.svg" id="7_el5mv"]
+[ext_resource type="Texture2D" path="res://assets/goose/parts/head.svg" id="8_t0g4k"]
+[ext_resource type="Texture2D" path="res://assets/goose/parts/cheeks.svg" id="9_jb41e"]
+[ext_resource type="Texture2D" path="res://assets/goose/parts/eyes_open.svg" id="10_55m8r"]
+[ext_resource type="Texture2D" path="res://assets/goose/parts/pupils.svg" id="11_ulcot"]
+[ext_resource type="Texture2D" path="res://assets/goose/parts/lids.svg" id="12_8jlcl"]
+[ext_resource type="Texture2D" path="res://assets/goose/parts/brows_neutral.svg" id="13_e6co7"]
+[ext_resource type="Texture2D" path="res://assets/goose/parts/beak_closed.svg" id="14_w1tto"]
+[ext_resource type="Texture2D" path="res://assets/goose/parts/tears.svg" id="15_vjahu"]
+[ext_resource type="Texture2D" path="res://assets/goose/parts/anger.svg" id="16_cayse"]
+[ext_resource type="Texture2D" path="res://assets/goose/parts/hat.svg" id="17_8wm0i"]
+[ext_resource type="Texture2D" path="res://assets/goose/parts/collar.svg" id="18_7u1gp"]
+[ext_resource type="Texture2D" path="res://assets/goose/parts/wing_right.svg" id="19_wk3k1"]
+[ext_resource type="Texture2D" path="res://assets/goose/parts/gavel.svg" id="20_t75le"]
+[ext_resource type="Texture2D" path="res://assets/goose/parts/exclaim.svg" id="21_ytx4r"]
+
+[sub_resource type="Animation" id="Animation_ijd0y"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Rig:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, -40)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Rig:rotation_degrees")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Rig/Torso:scale")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Rig/Torso/Head:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, -360)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Rig/Torso/Head:rotation_degrees")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Rig/Torso/Head/Hat:position")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, -330)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("Rig/Torso/Head/Hat:rotation_degrees")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("Rig/Torso/Head/Pupils:position")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("Rig/Torso/WingLeft:rotation_degrees")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("Rig/Torso/WingRight:rotation_degrees")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("Rig/Torso/WingRight/Gavel:rotation_degrees")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("Exclaim:visible")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/12/type = "value"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath("Impact:visible")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+
+[sub_resource type="Animation" id="Animation_3mcl2"]
+length = 1.6
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Rig:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.05, 0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4, 0.45, 0.5, 0.55, 0.6, 0.65, 0.7, 0.75, 0.8, 0.85, 0.9, 0.95, 1, 1.05, 1.1, 1.6),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(0, -40), Vector2(9, -40), Vector2(-9, -40), Vector2(9, -40), Vector2(-9, -40), Vector2(9, -40), Vector2(-9, -40), Vector2(9, -40), Vector2(-9, -40), Vector2(9, -40), Vector2(-9, -40), Vector2(9, -40), Vector2(-9, -40), Vector2(9, -40), Vector2(-9, -40), Vector2(9, -40), Vector2(-9, -40), Vector2(9, -40), Vector2(-9, -40), Vector2(9, -40), Vector2(-9, -40), Vector2(9, -40), Vector2(0, -40), Vector2(0, -40)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Rig/Torso:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.25, 1.3, 1.6),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1.08, 1.02), Vector2(1.08, 1.02), Vector2(1, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Rig/Torso/Head:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.25, 1.3, 1.6),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(0, -360), Vector2(0, -342), Vector2(0, -342), Vector2(0, -360)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Rig/Torso/WingLeft:rotation_degrees")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.25, 0.5, 0.75, 1, 1.6),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0, 30.0, 14.0, 30.0, 14.0, 0.0]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Rig/Torso/WingRight:rotation_degrees")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 0.25, 1.3, 1.6),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [0.0, -22.0, -18.0, 0.0]
+}
+
+[sub_resource type="Animation" id="Animation_wtndn"]
+length = 1.2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Rig/Torso/WingRight:rotation_degrees")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.35, 0.45, 0.55, 0.8, 1.2),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0, -35.0, -35.0, 8.0, 8.0, 0.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Rig/Torso/WingRight/Gavel:rotation_degrees")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.35, 0.45, 0.55, 0.8, 1.2),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0, -20.0, -20.0, 66.0, 66.0, 0.0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Rig/Torso/Head:rotation_degrees")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.35, 0.55, 1.2),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [0.0, -5.0, 6.0, 0.0]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Rig:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.55, 0.6, 0.7),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(0, -40), Vector2(0, -40), Vector2(0, -30), Vector2(0, -40)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Impact:visible")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 0.55, 0.8),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/5/type = "method"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath(".")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0.55),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"_strike"
+}]
+}
+
+[sub_resource type="Animation" id="Animation_kvga6"]
+length = 3.2
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Rig/Torso:scale")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.6),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1.015, 1.025)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Rig/Torso/Head:position")
+tracks/1/interp = 2
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 1.6),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0, -360), Vector2(0, -368)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Rig/Torso/Head/Pupils:position")
+tracks/2/interp = 2
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 1.2, 1.4, 2.2, 2.4),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(0, 0), Vector2(10, 0), Vector2(10, 0), Vector2(0, 0)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Rig/Torso/WingLeft:rotation_degrees")
+tracks/3/interp = 2
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 1.6),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 3.0]
+}
+
+[sub_resource type="Animation" id="Animation_jbb1e"]
+length = 1.8
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Rig:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.15, 0.27, 0.4, 0.52, 0.65, 0.77, 0.9, 1.02, 1.15, 1.27, 1.4, 1.52, 1.8),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(0, -40), Vector2(0, -62), Vector2(0, -40), Vector2(0, -62), Vector2(0, -40), Vector2(0, -62), Vector2(0, -40), Vector2(0, -62), Vector2(0, -40), Vector2(0, -62), Vector2(0, -40), Vector2(0, -62), Vector2(0, -40), Vector2(0, -40)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Rig/Torso:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.15, 0.27, 0.4, 0.52, 0.65, 0.77, 0.9, 1.02, 1.15, 1.27, 1.4, 1.52, 1.8),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(0.97, 1.04), Vector2(1.04, 0.95), Vector2(0.97, 1.04), Vector2(1.04, 0.95), Vector2(0.97, 1.04), Vector2(1.04, 0.95), Vector2(0.97, 1.04), Vector2(1.04, 0.95), Vector2(0.97, 1.04), Vector2(1.04, 0.95), Vector2(0.97, 1.04), Vector2(1.04, 0.95), Vector2(1, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Rig/Torso/Head:rotation_degrees")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.15, 0.4, 0.65, 0.9, 1.15, 1.4, 1.8),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0, 7.0, -9.0, 7.0, -9.0, 7.0, -9.0, 0.0]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Rig/Torso/WingLeft:rotation_degrees")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.15, 0.27, 0.4, 0.52, 0.65, 0.77, 0.9, 1.02, 1.15, 1.27, 1.4, 1.52, 1.8),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0, 28.0, 8.0, 28.0, 8.0, 28.0, 8.0, 28.0, 8.0, 28.0, 8.0, 28.0, 8.0, 0.0]
+}
+
+[sub_resource type="Animation" id="Animation_8qx3m"]
+length = 1.4
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Rig:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.3, 0.55, 1.4),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(0, -40), Vector2(0, -32), Vector2(0, -100), Vector2(0, -40), Vector2(0, -40)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Rig/Torso:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.3, 0.55, 0.75),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1.08, 0.9), Vector2(0.94, 1.08), Vector2(1.06, 0.95), Vector2(1, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Rig/Torso/Head/Hat:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.3, 0.7),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(0, -330), Vector2(0, -385), Vector2(0, -330)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Rig/Torso/WingLeft:rotation_degrees")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.3, 1.1, 1.4),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [0.0, 45.0, 40.0, 0.0]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Rig/Torso/WingRight:rotation_degrees")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 0.3, 1.1, 1.4),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [0.0, -30.0, -25.0, 0.0]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Exclaim:visible")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 0.2, 1.2),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+
+[sub_resource type="Animation" id="Animation_oy6wh"]
+length = 2.0
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Rig:rotation_degrees")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5, 1, 1.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [0.0, 4.0, 0.0, -4.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Rig/Torso/Head:rotation_degrees")
+tracks/1/interp = 2
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.5, 1, 1.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [0.0, -6.0, 0.0, 6.0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Rig/Torso/Head/Hat:rotation_degrees")
+tracks/2/interp = 2
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.6, 1.1, 1.6),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [0.0, 3.0, 0.0, -3.0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_884pf"]
+_data = {
+&"RESET": SubResource("Animation_ijd0y"),
+&"angry": SubResource("Animation_3mcl2"),
+&"gavel_hit": SubResource("Animation_wtndn"),
+&"idle": SubResource("Animation_kvga6"),
+&"laugh": SubResource("Animation_jbb1e"),
+&"surprised": SubResource("Animation_8qx3m"),
+&"sway": SubResource("Animation_oy6wh")
+}
+
+[sub_resource type="Animation" id="Animation_cpeyh"]
+length = 0.16
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Rig/Torso/Head/Lids:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.13),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_sosrx"]
+_data = {
+&"blink": SubResource("Animation_cpeyh")
+}
+
+[node name="GooseJudge" type="Node2D" unique_id=2085506956]
+script = ExtResource("1_b02gf")
+
+[node name="Shadow" type="Sprite2D" parent="." unique_id=354512270]
+texture = ExtResource("2_qk2xb")
+centered = false
+offset = Vector2(-270, -30)
+
+[node name="Impact" type="Sprite2D" parent="." unique_id=1979495493]
+visible = false
+texture = ExtResource("3_flatm")
+centered = false
+offset = Vector2(290, -250)
+
+[node name="Block" type="Sprite2D" parent="." unique_id=1913626804]
+texture = ExtResource("4_yuavi")
+centered = false
+offset = Vector2(320, -140)
+
+[node name="Feet" type="Sprite2D" parent="." unique_id=194525040]
+texture = ExtResource("5_v1kh8")
+centered = false
+offset = Vector2(-190, -150)
+
+[node name="Rig" type="Node2D" parent="." unique_id=2104070801]
+position = Vector2(0, -40)
+metadata/canvas = Vector2(400, 900)
+
+[node name="Torso" type="Node2D" parent="Rig" unique_id=284186463]
+position = Vector2(0, -10)
+metadata/canvas = Vector2(400, 890)
+
+[node name="Body" type="Sprite2D" parent="Rig/Torso" unique_id=1142694129]
+texture = ExtResource("6_og75j")
+centered = false
+offset = Vector2(-230, -390)
+
+[node name="WingLeft" type="Node2D" parent="Rig/Torso" unique_id=757053976]
+position = Vector2(-135, -280)
+metadata/canvas = Vector2(265, 610)
+
+[node name="Sleeve" type="Sprite2D" parent="Rig/Torso/WingLeft" unique_id=85622112]
+texture = ExtResource("7_el5mv")
+centered = false
+offset = Vector2(-185, -45)
+
+[node name="Head" type="Node2D" parent="Rig/Torso" unique_id=655769252]
+position = Vector2(0, -360)
+metadata/canvas = Vector2(400, 530)
+
+[node name="Base" type="Sprite2D" parent="Rig/Torso/Head" unique_id=1107610659]
+texture = ExtResource("8_t0g4k")
+centered = false
+offset = Vector2(-190, -370)
+
+[node name="Cheeks" type="Sprite2D" parent="Rig/Torso/Head" unique_id=1639338968]
+texture = ExtResource("9_jb41e")
+centered = false
+offset = Vector2(-175, -145)
+
+[node name="Eyes" type="Sprite2D" parent="Rig/Torso/Head" unique_id=612765086]
+texture = ExtResource("10_55m8r")
+centered = false
+offset = Vector2(-130, -275)
+
+[node name="Pupils" type="Sprite2D" parent="Rig/Torso/Head" unique_id=274415376]
+texture = ExtResource("11_ulcot")
+centered = false
+offset = Vector2(-130, -275)
+
+[node name="Lids" type="Sprite2D" parent="Rig/Torso/Head" unique_id=244324955]
+visible = false
+texture = ExtResource("12_8jlcl")
+centered = false
+offset = Vector2(-130, -275)
+
+[node name="Brows" type="Sprite2D" parent="Rig/Torso/Head" unique_id=1655775721]
+texture = ExtResource("13_e6co7")
+centered = false
+offset = Vector2(-140, -325)
+
+[node name="Beak" type="Sprite2D" parent="Rig/Torso/Head" unique_id=103276739]
+texture = ExtResource("14_w1tto")
+centered = false
+offset = Vector2(-130, -160)
+
+[node name="Tears" type="Sprite2D" parent="Rig/Torso/Head" unique_id=92065849]
+visible = false
+texture = ExtResource("15_vjahu")
+centered = false
+offset = Vector2(-195, -205)
+
+[node name="Anger" type="Sprite2D" parent="Rig/Torso/Head" unique_id=285613519]
+visible = false
+texture = ExtResource("16_cayse")
+centered = false
+offset = Vector2(105, -335)
+
+[node name="Hat" type="Node2D" parent="Rig/Torso/Head" unique_id=2065670036]
+position = Vector2(0, -330)
+metadata/canvas = Vector2(400, 200)
+
+[node name="Cap" type="Sprite2D" parent="Rig/Torso/Head/Hat" unique_id=1578356552]
+texture = ExtResource("17_8wm0i")
+centered = false
+offset = Vector2(-175, -160)
+
+[node name="Collar" type="Sprite2D" parent="Rig/Torso" unique_id=609139648]
+texture = ExtResource("18_7u1gp")
+centered = false
+offset = Vector2(-130, -375)
+
+[node name="WingRight" type="Node2D" parent="Rig/Torso" unique_id=1414327933]
+position = Vector2(135, -280)
+metadata/canvas = Vector2(535, 610)
+
+[node name="Sleeve" type="Sprite2D" parent="Rig/Torso/WingRight" unique_id=1972692895]
+texture = ExtResource("19_wk3k1")
+centered = false
+offset = Vector2(-30, -45)
+
+[node name="Gavel" type="Node2D" parent="Rig/Torso/WingRight" unique_id=642817985]
+position = Vector2(115, 155)
+metadata/canvas = Vector2(650, 765)
+
+[node name="Hammer" type="Sprite2D" parent="Rig/Torso/WingRight/Gavel" unique_id=120986598]
+texture = ExtResource("20_t75le")
+centered = false
+offset = Vector2(-40, -235)
+
+[node name="Exclaim" type="Sprite2D" parent="." unique_id=859894511]
+visible = false
+texture = ExtResource("21_ytx4r")
+centered = false
+offset = Vector2(180, -850)
+
+[node name="BlinkTimer" type="Timer" parent="." unique_id=417887474]
+one_shot = true
+
+[node name="Anim" type="AnimationPlayer" parent="." unique_id=441441719]
+libraries/ = SubResource("AnimationLibrary_884pf")
+
+[node name="Blinker" type="AnimationPlayer" parent="." unique_id=1066606420]
+libraries/ = SubResource("AnimationLibrary_sosrx")

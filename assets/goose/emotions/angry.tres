@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="GooseEmotion" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/goose/parts/beak_angry.svg" id="1_t4kum"]
+[ext_resource type="Texture2D" path="res://assets/goose/parts/brows_angry.svg" id="2_bcjpu"]
+[ext_resource type="Texture2D" path="res://assets/goose/parts/eyes_open.svg" id="3_nv3a6"]
+[ext_resource type="Texture2D" path="res://assets/goose/parts/pupils_small.svg" id="4_pufkt"]
+[ext_resource type="Script" path="res://scripts/characters/goose_emotion.gd" id="5_bw7py"]
+
+[resource]
+script = ExtResource("5_bw7py")
+eyes = ExtResource("3_nv3a6")
+pupils = ExtResource("4_pufkt")
+brows = ExtResource("2_bcjpu")
+beak = ExtResource("1_t4kum")
+show_cheeks = false
+show_anger = true

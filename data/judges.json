@@ -1,0 +1,6 @@
+[
+	{"id": "fair", "name": "Справедливый", "about": "Выслушает обоих и не торопится с выводами.", "emotion": "neutral", "loop": "idle"},
+	{"id": "kind", "name": "Добряк", "about": "Ищет, как помирить стороны.", "emotion": "happy", "loop": "sway"},
+	{"id": "strict", "name": "Строгий", "about": "Порядок в зале! Поблажек не будет.", "emotion": "angry", "loop": "idle"},
+	{"id": "funny", "name": "Хохотун", "about": "Любое дело для него повод посмеяться.", "emotion": "laughing", "loop": "sway"}
+]
